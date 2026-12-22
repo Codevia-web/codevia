@@ -33,7 +33,7 @@ p{color:var(--muted);margin:0 0 12px}h3{margin:0}
 .orbit{position:absolute;width:360px;height:110px;border:3px solid var(--p2);border-radius:50%;rotate:-15deg;opacity:.6;animation:o 6s ease-in-out infinite alternate}
 @keyframes o{to{rotate:15deg}}@media(prefers-reduced-motion:reduce){.orbit{animation:none}html{scroll-behavior:auto}}
 .phone{position:relative;width:230px;border:8px solid #23265a;border-radius:34px;overflow:hidden;background:#000}
-.phone img{display:block;width:100%}
+.phone img{display:block;width:100%;height:auto}
 .row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:start}
 .work a{color:var(--text);text-decoration:none;text-align:center;font-weight:700}.work .phone{margin:0 auto 10px;width:100%;max-width:230px}
 .pack{background:var(--card);border-radius:20px;padding:22px;border:1px solid var(--line)}
@@ -78,30 +78,47 @@ section[id],h2{scroll-margin-top:16px}.hero{min-height:78vh}
 .fixed.off~.wa-float{bottom:calc(16px + env(safe-area-inset-bottom,0px))}
 @media(max-width:700px){.about{flex-direction:column;text-align:center}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.promo{background:linear-gradient(90deg,#6a4df0,#8f5fe8);text-align:center;font-weight:700;padding:8px 16px;font-size:14px}
+.calc{display:grid;gap:12px;max-width:600px;margin:auto;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.chk{display:flex;gap:10px;align-items:center}.chk input{width:20px;height:20px}
+.specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}.specs div{display:grid;gap:8px;padding:18px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.scroll{overflow-x:auto}table{width:100%;min-width:560px;border-collapse:collapse;font-size:14px}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:start}tr>:nth-child(2){background:#6a4df033;font-weight:700}
 </style></head>
 <body>
+<!-- عدّل أو امسح العرض. اعرضه بس لو هتلتزم بيه -->
+<div class="promo">عرض محدود: استضافة ودومين مجاناً للسنة الأولى عند طلب موقعك هذا الأسبوع</div>
 <header class="wrap"><div class="brand"><svg width="38" height="38" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f7cf3"/><stop offset="1" stop-color="#c9a8f8"/></linearGradient></defs><path d="M72 28A34 34 0 1 0 72 72" fill="none" stroke="url(#g)" stroke-width="16"/><ellipse cx="50" cy="52" rx="44" ry="11" transform="rotate(-15 50 52)" fill="none" stroke="#a57cf5" stroke-width="4"/><path d="M42 42l-8 8 8 8M58 42l8 8-8 8" fill="none" stroke="#fff" stroke-width="4"/></svg><span>Codevia</span></div><nav><a href="#idea">فكرتك موقعنا</a><a href="#work">مشاريعنا</a><a href="#reviews">الآراء</a><a href="#order">اطلب</a></nav><a class="btn sm" href="#order">اطلب دلوقتي</a></header>
 <main class="wrap">
 <section class="hero"><div><h1>موقعك الاحترافي جاهز يشتغل عنك 24 ساعة</h1>
 <p>بنصمم ونبرمج مواقع وصفحات هبوط ومتاجر إلكترونية مخصوص لمشروعك.</p>
 <p>بنأكد حجزك بعربون، والباقي حسب الاتفاق.</p>
 <a class="btn" href="#order">ابدأ مشروعك</a><a class="btn wa" id="ask" target="_blank" rel="noopener">اسألنا على واتساب</a></div>
-<div class="stage"><div class="orbit"></div><div class="phone"><img src="images/restaurant.webp" alt="نموذج موقع مطعم على الموبايل"></div></div></section>
+<div class="stage"><div class="orbit"></div><div class="phone"><img src="restaurant.webp" alt="نموذج موقع مطعم على الموبايل"></div></div></section>
 <section class="idea" id="idea"><h2>فكرتك… موقعنا</h2><p>احكيلنا فكرتك بكلامك العادي، وإحنا نحوّلها لموقع.</p>
 <div class="row"><div><h3>الفكرة</h3><p>بنفهم مشروعك بيبيع إيه ولمين.</p></div><div><h3>التصميم</h3><p>بنرسم شكل الموقع بهويتك وألوانك.</p></div><div><h3>الإطلاق</h3><p>بنبرمجه ونسلّمه جاهز للزوار.</p></div></div>
 <a class="btn" href="#order">ابعت فكرتك</a></section>
-<h2 id="work">مشاريعنا</h2><p>نماذج تجريبية توضّح شكل الشغل. دوس على أي واحد.</p><div class="row work"><a href="demo-restaurant.html" target="_blank" rel="noopener"><div class="phone"><img loading="lazy" width="360" height="680" src="images/restaurant.webp" alt="مطعم البيت"></div>مطعم البيت (نموذج)</a><a href="demo-clinic.html" target="_blank" rel="noopener"><div class="phone"><img loading="lazy" width="360" height="680" src="images/clinic.webp" alt="عيادة الشفاء"></div>عيادة الشفاء (نموذج)</a><a href="demo-shop.html" target="_blank" rel="noopener"><div class="phone"><img loading="lazy" width="360" height="680" src="images/shop.webp" alt="متجر ستايل"></div>متجر ستايل (نموذج)</a></div>
+<h2 id="work">مشاريعنا</h2><p>نماذج تجريبية توضّح شكل الشغل. دوس على أي واحد.</p><div class="row work"><a href="demo-restaurant.html" target="_blank" rel="noopener"><div class="phone"><img loading="lazy" width="540" height="960" src="restaurant.webp" alt="مطعم البيت"></div>مطعم البيت (نموذج)</a><a href="demo-clinic.html" target="_blank" rel="noopener"><div class="phone"><img loading="lazy" width="540" height="960" src="clinic.webp" alt="عيادة الشفاء"></div>عيادة الشفاء (نموذج)</a><a href="demo-shop.html" target="_blank" rel="noopener"><div class="phone"><img loading="lazy" width="540" height="960" src="shop.webp" alt="متجر ستايل"></div>متجر ستايل (نموذج)</a></div>
 <h2>اختار باقتك</h2>
 <!-- عدّل السعر من هنا -->
-<p class="price">الأسعار تبدأ من <b>2,999 ج</b>، والسعر النهائي حسب المشروع.</p><div class="row"><div class="pack"><h3>صفحة هبوط</h3><ul><li>صفحة مركزة على البيع</li><li>زر طلب على واتساب</li><li>شكل مظبوط على الموبايل</li></ul><a class="btn ghost" href="#order" data-t="صفحة هبوط">اطلب صفحة هبوط</a></div><div class="pack best"><small>الأنسب</small><h3>موقع تعريفي</h3><ul><li>تصميم بهوية مشروعك</li><li>صفحات للخدمات والشغل</li><li>تجهيز لمحركات البحث</li></ul><a class="btn" href="#order" data-t="موقع تعريفي">اطلب موقع تعريفي</a></div><div class="pack"><h3>متجر إلكتروني</h3><ul><li>منتجات وسلة</li><li>طلبات وشحن</li><li>طرق دفع</li></ul><a class="btn ghost" href="#order" data-t="متجر إلكتروني">اطلب متجر إلكتروني</a></div></div>
+<p class="price">الباقات تبدأ من <b>2,500 ج.م</b></p><div class="row"><div class="pack"><h3>صفحة هبوط</h3><p class="price">من <b>2,500 ج.م</b></p><ul><li>صفحة مركزة على البيع</li><li>زر طلب على واتساب</li><li>شكل مظبوط على الموبايل</li></ul><a class="btn ghost" href="#order" data-t="صفحة هبوط">اطلب صفحة هبوط</a></div><div class="pack best"><small>الأنسب</small><h3>موقع تعريفي</h3><p class="price">من <b>4,500 ج.م</b></p><ul><li>تصميم بهوية مشروعك</li><li>صفحات للخدمات والشغل</li><li>تجهيز لمحركات البحث</li></ul><a class="btn" href="#order" data-t="موقع تعريفي">اطلب موقع تعريفي</a></div><div class="pack"><h3>متجر إلكتروني</h3><p class="price">من <b>7,500 ج.م</b></p><ul><li>منتجات وسلة</li><li>طلبات وشحن</li><li>طرق دفع</li></ul><a class="btn ghost" href="#order" data-t="متجر إلكتروني">اطلب متجر إلكتروني</a></div></div>
+<section id="calc"><h2>احسب تكلفة موقعك</h2><div class="calc">
+<label>نوع الموقع<select id="ct"><option>صفحة هبوط</option><option>موقع تعريفي</option><option>متجر إلكتروني</option></select></label>
+<label>عدد الصفحات<input id="cp" type="number" min="1" max="30" value="1"></label>
+<label class="chk"><input type="checkbox" value="pay"> متجر ودفع أونلاين</label>
+<label class="chk"><input type="checkbox" value="lang"> لغتين</label>
+<label class="chk"><input type="checkbox" value="book"> حجز مواعيد</label>
+<p class="price" aria-live="polite">تقديرياً <b id="ctotal"></b></p><p>السعر النهائي بنأكده بعد ما نعرف التفاصيل.</p>
+<button class="btn" type="button" id="cbook">احجز هذا العرض على واتساب</button><p class="toast" id="cmsg" role="status"></p></div></section>
+<h2>مواصفات موقعك القياسية</h2><div class="specs"><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b69cff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><b>سرعة عالية (PageSpeed 90+)</b></div><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b69cff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="14" height="12" rx="2"/><rect x="15" y="9" width="7" height="12" rx="1.5"/></svg><b>متوافق مع كل الشاشات</b></div><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b69cff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><b>مهيأ لمحركات البحث (SEO)</b></div><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b69cff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16M8 4v4M16 10v4M10 16v4"/></svg><b>لوحة تحكم سهلة</b></div><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#b69cff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><b>حماية وشهادة SSL مجانية</b></div></div>
+<h2>ليه Codevia؟</h2><div class="scroll"><table><tr><th></th><th>Codevia</th><th>مستقل غير مضمون</th><th>شركة كبيرة</th></tr><tr><th>الالتزام بالميعاد</th><td>ميعاد متفق عليه من البداية</td><td>بيختلف من شخص للتاني</td><td>التزام بعقود ومراحل أطول</td></tr><tr><th>الدعم</th><td>تواصل مباشر على واتساب</td><td>ممكن يقف بعد التسليم</td><td>غالباً بنظام تذاكر وعقد</td></tr><tr><th>ملكية الكود</th><td>ملكك بالكامل</td><td>حسب الاتفاق</td><td>حسب العقد</td></tr><tr><th>وضوح السعر</th><td>سعر متفق عليه قبل البدء</td><td>ممكن يتغير</td><td>عرض مفصل وتكلفة أعلى</td></tr></table></div>
 <h2>من الطلب للتسليم</h2><ol class="steps"><li>تسجّل طلبك باسمك ورقمك ونوع المشروع</li><li>نكلمك على واتساب في نفس اليوم ونتفق على التفاصيل والعربون</li><li>نبدأ الشغل وتتابع معانا لحد التسليم</li></ol>
 <h2>مشروعك ملكك</h2><p>الموقع والمحتوى بتوعك بالكامل، وبنتعامل مع بياناتك بسرية.</p>
 <section id="about"><h2>مين إحنا</h2>
 <div class="about">
-<!-- حط صورتك في images/me.webp واستبدل كلمة "صورتك" بـ: <img src="images/me.webp" alt="صورتي" loading="lazy"> -->
+<!-- حط صورتك في me.webp واستبدل كلمة "صورتك" بـ: <img src="me.webp" alt="صورتي" loading="lazy"> -->
 <div class="avatar">صورتك</div>
 <!-- عدّل النص ده بكلامك -->
-<div><h3>Codevia</h3><p>بنساعد أصحاب المشاريع في مصر يظهروا على النت بشكل يليق بشغلهم. بنسمعك الأول، ونكلمك بلغة بسيطة من غير مصطلحات معقدة، ونتابع معاك لحد ما موقعك يشتغل.</p></div>
+<div><h3>فريق Codevia</h3><p>مطورون ومصممون مصريون شغوفون بتحويل أفكار المشاريع لمواقع تليق بيها. بنسمعك الأول، ونكلمك بلغة بسيطة، ونتابع معاك لحد ما موقعك يشتغل.</p></div>
 </div></section>
 <section id="reviews"><h2>آراء العملاء</h2>
 <!-- كروت الآراء: القسم مخفي لحد ما تضيف كارت. انسخ المثال برة التعليق لكل رأي حقيقي وبإذن صاحبه -->
@@ -168,5 +185,23 @@ if (PIXEL_ID) {
 </script>
 <script>document.querySelectorAll("[data-t]").forEach(function(a){a.addEventListener("click",function(){document.getElementById("s").value=a.dataset.t;});});</script>
 <script>document.getElementById("rv").addEventListener("submit",function(e){e.preventDefault();openWA("رأيي في Codevia\nالاسم: "+rn.value+"\n"+rt.value, document.querySelector("#reviews .toast"));});</script>
+<script>
+// عدّل أسعار الحاسبة من هنا
+var BASE = {"صفحة هبوط":2500, "موقع تعريفي":4500, "متجر إلكتروني":7500};
+var PAGE = 300, ADD = {pay:2000, lang:1500, book:1200};
+var boxes = document.querySelectorAll(".chk input"), total = 0;
+function calc() {
+  var shop = ct.value === "متجر إلكتروني";
+  boxes[0].disabled = shop; if (shop) boxes[0].checked = false;
+  total = BASE[ct.value] + (Math.min(30, Math.max(1, parseInt(cp.value) || 1)) - 1) * PAGE;
+  boxes.forEach(function (b) { if (b.checked) total += ADD[b.value]; });
+  ctotal.textContent = total.toLocaleString("en-US") + " ج.م";
+}
+document.getElementById("calc").addEventListener("input", calc); calc();
+cbook.addEventListener("click", function () {
+  var f = Array.from(boxes).filter(function (b) { return b.checked; }).map(function (b) { return b.parentNode.textContent.trim(); });
+  openWA("عايز أحجز العرض ده\nالنوع: " + ct.value + "\nالصفحات: " + (parseInt(cp.value) || 1) + "\nالإضافات: " + (f.join("، ") || "لا يوجد") + "\nالتقدير: " + ctotal.textContent, "cmsg");
+});
+</script>
 </body>
 </html>
