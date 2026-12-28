@@ -148,6 +148,26 @@ footer{padding-bottom:40px}
 .fixed.off~.float-social{bottom:calc(80px + env(safe-area-inset-bottom,0px))}
 .wa-float.hide~.float-social{opacity:0;visibility:hidden}
 @media(max-width:700px){.float-social{left:13px;bottom:calc(146px + env(safe-area-inset-bottom,0px));gap:8px}.float-social a{width:40px;height:40px}.fixed.off~.float-social{bottom:calc(72px + env(safe-area-inset-bottom,0px))}}
+/* ===== تصميم هادي ===== */
+:root{--bg-main:#121318;--bg-alt:#121318;--bg-card:#191b22;--accent:#aa9ddb;--accent-hover:#aa9ddb;--accent-glow:transparent;--text-heading:#e9e8ee;--text-body:#aaabb8;--border-subtle:#2a2c36;--whatsapp:#86c7a0}
+body{line-height:1.9}
+.band{padding:64px 0}.band+.band .wrap{border-top:1px solid var(--line);padding-top:56px}.band+.band{padding-top:0}
+.orbit,.stage:before,.hero:after{display:none}.hero{min-height:0;padding-block:56px}
+.btn:not(.ghost):not(.wa){background:var(--accent);color:#17141f}
+#ask{background:none;color:var(--text);border-color:var(--line)}
+.idea{background:var(--bg-card)}
+.pack.best,.pack.best:hover{border-width:1px;box-shadow:none;transform:none}.pack.best small{color:#17141f}
+.calc,.float-social a{box-shadow:none}
+.band details[open] summary:after{color:#17141f}
+input,select,textarea,.stepper button{background:var(--bg-main);border-color:var(--line);color:var(--text)}
+tr>:nth-child(2){background:#aa9ddb14}
+.work .phone img{aspect-ratio:3/4}
+.float-social{display:none}
+@media(hover:hover){.btn:hover,.pack:hover,.work a:hover,.social a:hover,.wa-float:hover,.pack.best:hover{transform:none;box-shadow:none}.work a:hover img{transform:none}.btn:not(.ghost):not(.wa):not(#cbook):hover{background:#bbb0e6}}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;padding-bottom:56px}
+.stats div{background:var(--bg-card);border:1px solid var(--line);border-radius:18px;padding:26px 10px;text-align:center}
+.stats b{display:block;font-size:clamp(24px,3vw,34px);line-height:1.5}.stats span{color:var(--muted);font-size:15px}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr;gap:10px}.hero{padding-block:32px}}
 </style></head>
 <body>
 <header class="wrap"><div class="brand"><svg width="38" height="38" viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6f7cf3"/><stop offset="1" stop-color="#c9a8f8"/></linearGradient></defs><path d="M72 28A34 34 0 1 0 72 72" fill="none" stroke="url(#g)" stroke-width="16"/><ellipse cx="50" cy="52" rx="44" ry="11" transform="rotate(-15 50 52)" fill="none" stroke="#a57cf5" stroke-width="4"/><path d="M42 42l-8 8 8 8M58 42l8 8-8 8" fill="none" stroke="#fff" stroke-width="4"/></svg><span>Codevia</span></div><nav><a href="#idea">فكرتك موقعنا</a><a href="#work">مشاريعنا</a><a href="#reviews">الآراء</a><a href="#order">اطلب</a></nav><a class="btn sm" href="#order">اطلب دلوقتي</a></header>
@@ -158,6 +178,12 @@ footer{padding-bottom:40px}
 <a class="btn" href="#order">ابدأ مشروعك</a><a class="btn wa" id="ask" target="_blank" rel="noopener">اسألنا على واتساب</a></div>
 <div class="stage"><div class="orbit"></div><div class="phone"><img src="restaurant.webp" alt="نموذج موقع مطعم على الموبايل"></div></div></section>
 </div>
+<div class="wrap"><section class="stats" aria-label="باختصار">
+<div><b>3</b><span>نماذج تقدر تتصفحها</span></div>
+<div><b>2,500 ج.م</b><span>بداية الأسعار</span></div>
+<div><b>نفس اليوم</b><span>بنكلمك على واتساب</span></div>
+<div><b>100%</b><span>ملكية الكود ليك</span></div>
+</section></div>
 <div class="band"><div class="wrap">
 <section class="idea" id="idea"><h2>فكرتك… موقعنا</h2><p>احكيلنا فكرتك بكلامك العادي، وإحنا نحوّلها لموقع.</p>
 <div class="row"><div><h3>الفكرة</h3><p>بنفهم مشروعك بيبيع إيه ولمين.</p></div><div><h3>التصميم</h3><p>بنرسم شكل الموقع بهويتك وألوانك.</p></div><div><h3>الإطلاق</h3><p>بنبرمجه ونسلّمه جاهز للزوار.</p></div></div>
@@ -182,7 +208,7 @@ footer{padding-bottom:40px}
 <button class="btn" type="button" id="cbook">احجز هذا العرض على واتساب</button><p class="toast" id="cmsg" role="status"></p></div></section>
 </div></div>
 <div class="band"><div class="wrap">
-<h2>مواصفات موقعك القياسية</h2><div class="specs"><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><b>سرعة عالية</b></div><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="14" height="12" rx="2"/><rect x="15" y="9" width="7" height="12" rx="1.5"/></svg><b>متوافق مع كل الشاشات</b></div><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><b>مهيأ لمحركات البحث (SEO)</b></div><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#3b82f6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><b>حماية وشهادة SSL مجانية</b></div></div>
+<h2>مواصفات موقعك القياسية</h2><div class="specs"><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#aa9ddb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg><b>سرعة عالية</b></div><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#aa9ddb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="14" height="12" rx="2"/><rect x="15" y="9" width="7" height="12" rx="1.5"/></svg><b>متوافق مع كل الشاشات</b></div><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#aa9ddb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><b>مهيأ لمحركات البحث (SEO)</b></div><div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#aa9ddb" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><b>حماية وشهادة SSL مجانية</b></div></div>
 </div></div>
 <div class="band alt"><div class="wrap">
 <h2>ليه Codevia؟</h2><div class="scroll"><table><tr><th></th><th>Codevia</th><th>مستقل غير مضمون</th><th>شركة كبيرة</th></tr><tr><th>الالتزام بالميعاد</th><td>ميعاد متفق عليه من البداية</td><td>بيختلف من شخص للتاني</td><td>التزام بعقود ومراحل أطول</td></tr><tr><th>الدعم</th><td>تواصل مباشر على واتساب</td><td>ممكن يقف بعد التسليم</td><td>غالباً بنظام تذاكر وعقد</td></tr><tr><th>ملكية الكود</th><td>ملكك بالكامل</td><td>حسب الاتفاق</td><td>حسب العقد</td></tr><tr><th>وضوح السعر</th><td>سعر متفق عليه قبل البدء</td><td>ممكن يتغير</td><td>عرض مفصل وتكلفة أعلى</td></tr></table></div>
